@@ -67,7 +67,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
 
-    - uses: haskell-actions/setup@v2.12
+    - uses: haskell-actions/setup@v2.13
       id: setup-haskell-cabal
       name: Setup Haskell
       with:
